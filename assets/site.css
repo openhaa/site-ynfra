@@ -34,7 +34,7 @@ a{color:var(--texto);text-underline-offset:4px}
 .topo{position:sticky;top:0;z-index:60;background:rgba(13,13,16,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}
 .topo .faixa{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:var(--topo)}
 .marca{display:flex;align-items:center;min-height:44px;flex:none;width:fit-content}
-.marca img{width:248px}
+.marca img{width:252px}
 .menu,.menu ul{display:flex;align-items:center;gap:4px}
 .menu{gap:16px}
 .menu li a{display:flex;align-items:center;min-height:44px;padding:0 11px;border-radius:var(--raio-botao);color:var(--texto);font-weight:500;font-size:.9375rem;text-decoration:none;white-space:nowrap;transition:background-color .15s}
@@ -182,7 +182,7 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
 }
 @media(max-width:640px){
   :root{--topo:68px}
-  .marca img{width:216px}
+  .marca img{width:220px}
   .secao{padding-block:64px}
   .solucoes,.parceiros,.diferenciais,.campos,.indicadores{grid-template-columns:1fr}
   .indicadores li,.indicadores li+li{padding:14px 0;border-left:0}
