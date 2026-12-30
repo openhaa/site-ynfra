@@ -1,5 +1,21 @@
 (function () {
   'use strict';
+  // Botão de tema claro e escuro. A escolha fica só neste navegador.
+  var raiz = document.documentElement, tema = document.querySelector('.tema'), barra = document.querySelector('meta[name=theme-color]');
+  var corEscura = barra.content;
+  function aplicarTema(nome) {
+    raiz.setAttribute('data-tema', nome);
+    barra.content = nome === 'claro' ? '#FFFFFF' : corEscura;
+    tema.setAttribute('aria-label', nome === 'claro' ? 'Mudar para o tema escuro' : 'Mudar para o tema claro');
+    tema.title = tema.getAttribute('aria-label');
+  }
+  aplicarTema(raiz.getAttribute('data-tema') || 'escuro');
+  tema.addEventListener('click', function () {
+    var nome = raiz.getAttribute('data-tema') === 'claro' ? 'escuro' : 'claro';
+    aplicarTema(nome);
+    try { localStorage.setItem('tema', nome); } catch (e) { /* vale só nesta página */ }
+  });
+
   var botao = document.querySelector('.menu-botao'), menu = document.getElementById('menu');
   function abrir(sim) {
     menu.classList.toggle('aberto', sim);

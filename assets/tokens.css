@@ -5,13 +5,22 @@
 @font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2")}
 :root{
+  color-scheme:dark;
   /* valores da marca */
   --carvao:#0D0D10; --grafite:#1E1D20; --roxo:#4C157B; --vermelho:#E61E25; --branco:#FFFFFF; --cinza:#D1D5DB; --whatsapp:#25D366;
   /* funções */
   --fundo:var(--carvao); --superficie:var(--grafite); --borda:rgba(255,255,255,.1); --borda-forte:rgba(255,255,255,.55);
   --texto:var(--branco); --texto-longo:var(--cinza); --acao:var(--roxo); --destaque:var(--vermelho); --erro:#FCA5A5;
+  --foco:var(--branco); --topo-fundo:rgba(13,13,16,.82); --pontos:rgba(255,255,255,.055); --realce:rgba(255,255,255,.09); --linha:rgba(255,255,255,.28); --faixa-sobre:rgba(30,29,32,.45); --cartao-ativo:#2a2830; --logos:none;
   /* tipografia */
   --titulos:Oswald,"Arial Narrow",sans-serif; --corpo:Inter,system-ui,sans-serif; --tecnica:"JetBrains Mono",ui-monospace,monospace;
   /* forma */
   --raio:12px; --raio-botao:8px; --topo:80px;
+}
+/* tema claro: só as funções mudam; as cores da marca são as mesmas */
+[data-tema=claro]{
+  color-scheme:light;
+  --fundo:#F6F5F8; --superficie:var(--branco); --borda:rgba(13,13,16,.13); --borda-forte:rgba(13,13,16,.55);
+  --texto:var(--carvao); --texto-longo:#3F3D46; --erro:#B4131A;
+  --foco:var(--roxo); --topo-fundo:rgba(255,255,255,.88); --pontos:rgba(13,13,16,.07); --realce:rgba(76,21,123,.09); --linha:rgba(13,13,16,.35); --faixa-sobre:var(--branco); --cartao-ativo:#F1ECF7; --logos:invert(1);
 }
