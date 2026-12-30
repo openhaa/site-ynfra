@@ -1,0 +1,17 @@
+/* Decisões visuais da Ynfra.pro. Mude aqui, não no site.css. */
+@font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(fonts/oswald-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2")}
+:root{
+  /* valores da marca */
+  --carvao:#0D0D10; --grafite:#1E1D20; --roxo:#4C157B; --vermelho:#E61E25; --branco:#FFFFFF; --cinza:#D1D5DB; --whatsapp:#25D366;
+  /* funções */
+  --fundo:var(--carvao); --superficie:var(--grafite); --borda:rgba(255,255,255,.1); --borda-forte:rgba(255,255,255,.55);
+  --texto:var(--branco); --texto-longo:var(--cinza); --acao:var(--roxo); --destaque:var(--vermelho); --erro:#FCA5A5;
+  /* tipografia */
+  --titulos:Oswald,"Arial Narrow",sans-serif; --corpo:Inter,system-ui,sans-serif; --tecnica:"JetBrains Mono",ui-monospace,monospace;
+  /* forma */
+  --raio:12px; --raio-botao:8px; --topo:80px;
+}
