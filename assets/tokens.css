@@ -19,7 +19,7 @@
 }
 /* tema claro: só as funções mudam; as cores da marca são as mesmas */
 [data-tema=claro]{
-  color-scheme:light;
+  color-scheme:light only; /* "only" impede o Modo Escuro Adaptável do Safari 27.3 de escurecer o tema claro */
   --fundo:#F6F5F8; --superficie:var(--branco); --borda:rgba(13,13,16,.13); --borda-forte:rgba(13,13,16,.55);
   --texto:var(--carvao); --texto-longo:#3F3D46; --erro:#B4131A;
   --foco:var(--roxo); --topo-fundo:rgba(255,255,255,.88); --pontos:rgba(13,13,16,.07); --realce:rgba(76,21,123,.09); --linha:rgba(13,13,16,.35); --faixa-sobre:var(--branco); --cartao-ativo:#F1ECF7; --logos:invert(1);
