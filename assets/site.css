@@ -70,15 +70,15 @@ a{color:var(--texto);text-underline-offset:4px}
 .titulo p{margin-top:16px;font-size:1.125rem}
 .cartao{background:var(--superficie);border:1px solid var(--borda);border-radius:var(--raio)}
 
-.parceiros{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--borda);border:1px solid var(--borda);border-radius:var(--raio);overflow:hidden}
-.parceiros li{padding:32px;background:var(--fundo);transition:background-color .2s}
-.parceiros li:hover{background:radial-gradient(circle at 20% 0,rgba(76,21,123,.75),transparent 75%) var(--superficie)}
+.tecnologias{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--borda);border:1px solid var(--borda);border-radius:var(--raio);overflow:hidden}
+.tecnologias li{padding:32px;background:var(--fundo);transition:background-color .2s}
+.tecnologias li:hover{background:radial-gradient(circle at 20% 0,rgba(76,21,123,.75),transparent 75%) var(--superficie)}
 .plogo{display:flex;align-items:center;height:44px;margin-bottom:20px}
 .plogo img{height:26px;width:auto;max-width:190px;opacity:.8;filter:var(--logos);transition:opacity .2s}
 .plogo img.simbolo{height:42px}
-.parceiros li:hover img{opacity:1}
-.parceiros h3{font-size:1.0625rem}
-.parceiros p{margin-top:4px;font-size:.9375rem}
+.tecnologias li:hover img{opacity:1}
+.tecnologias h3{font-size:1.0625rem}
+.tecnologias p{margin-top:4px;font-size:.9375rem}
 
 #solucoes{padding-top:0}
 .solucoes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -138,6 +138,11 @@ a{color:var(--texto);text-underline-offset:4px}
 .nome{color:var(--texto);font-size:1.25rem;font-weight:600;text-align:center}
 .clientes .convite{background:var(--roxo);color:var(--branco);font-weight:600;text-align:center}
 .clientes .convite:hover{background:#5f1c99}
+.clientes .duplo{grid-column:span 2}
+.indiretos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:center;margin-top:40px;padding-top:40px;border-top:1px solid var(--borda)}
+.indiretos>*{grid-column:span 2}
+.indiretos .clientes{grid-template-columns:1fr 1fr}
+.indiretos p{margin-top:6px}
 
 #contato{padding-top:0}
 .contato{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px;align-items:stretch}
@@ -195,13 +200,15 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
 }
 @media(max-width:999px){
   .hero-grade{grid-template-columns:1fr;gap:40px;padding-block:48px}
-  .solucoes,.parceiros{grid-template-columns:1fr 1fr}
-  .parceiros li:last-child{grid-column:1/-1}
+  .solucoes,.tecnologias{grid-template-columns:1fr 1fr}
+  .tecnologias li:last-child{grid-column:1/-1}
   .historia,.contato{grid-template-columns:1fr;gap:40px}
   .contato{gap:20px}
   .valores ul{grid-template-columns:repeat(2,1fr)}
   .diferenciais{grid-template-columns:1fr}
   .clientes{grid-template-columns:repeat(3,1fr)}
+  .indiretos{grid-template-columns:repeat(3,1fr)}
+  .indiretos>:first-child{grid-column:span 1}
   .rodape-grade{grid-template-columns:1fr 1fr;gap:40px}
   .rodape-grade>:first-child{grid-column:1/-1}
 }
@@ -209,7 +216,7 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
   :root{--topo:68px}
   .marca img{width:min(220px,100vw - 160px)}
   .secao{padding-block:64px}
-  .solucoes,.parceiros,.diferenciais,.campos,.indicadores{grid-template-columns:1fr}
+  .solucoes,.tecnologias,.diferenciais,.campos,.indicadores{grid-template-columns:1fr}
   .indicadores li,.indicadores li+li{padding:14px 0;border-left:0}
   .indicadores li+li{border-top:1px solid var(--borda)}
   .acoes .botao{width:100%}
@@ -217,8 +224,10 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
   .no .ic{width:1rem;height:1rem}
   .emblema{width:40%}
   .mapa{width:92%}
-  .parceiros li{padding:24px}
+  .tecnologias li{padding:24px}
   .clientes{grid-template-columns:1fr 1fr;gap:12px}
+  .indiretos,.indiretos>:first-child{grid-template-columns:1fr;grid-column:auto}
+  .indiretos>*{grid-column:auto}
   .clientes a{height:116px;padding:14px}
   .clientes img{max-width:116px;max-height:68px}
   .nome{font-size:1.0625rem}
@@ -240,5 +249,5 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
 /* tema claro: ajustes que as variáveis não resolvem */
 [data-tema=claro] .hero{background:linear-gradient(105deg,transparent 45%,rgba(76,21,123,.16))}
 [data-tema=claro] .selo{background:var(--roxo);color:var(--branco)}
-[data-tema=claro] .parceiros li:hover{background:var(--cartao-ativo)}
+[data-tema=claro] .tecnologias li:hover{background:var(--cartao-ativo)}
 [data-tema=claro] .flutuante{box-shadow:0 4px 14px rgba(13,13,16,.28)}
