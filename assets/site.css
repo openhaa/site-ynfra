@@ -186,10 +186,10 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
 .retorno{padding:14px 16px;border-left:4px solid var(--whatsapp);background:var(--fundo);color:var(--texto)}
 
 .rodape{border-top:1px solid var(--borda);background:var(--fundo)}
-.rodape-grade{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:56px;padding-block:64px 40px}
+.rodape-grade{display:grid;grid-template-columns:1.5fr .8fr 1.1fr 1.1fr;gap:48px;padding-block:64px 40px}
 .rodape p{margin:20px 0;max-width:46ch}
 .rodape h2{margin-bottom:10px;font:600 1rem/1.5 var(--corpo)}
-.rodape nav a,.rodape-grade>div:last-child a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;color:var(--texto-longo)}
+.rodape nav a,.rodape-grade>div:last-child a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;padding-block:5px;line-height:1.35;color:var(--texto-longo)}
 .rodape-grade>div:last-child li:not(:has(a)){padding-block:9px}
 .rodape nav a:not(:hover){text-decoration:none}
 .rodape .direitos{max-width:none;margin:0 auto;padding:24px 88px 28px 0;border-top:1px solid var(--borda);font-size:.875rem}
@@ -280,7 +280,7 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
   .clientes{grid-template-columns:repeat(3,1fr)}
   .indiretos{grid-template-columns:repeat(3,1fr)}
   .indiretos>:first-child{grid-column:span 1}
-  .rodape-grade{grid-template-columns:1fr 1fr;gap:40px}
+  .rodape-grade{grid-template-columns:repeat(3,1fr);gap:40px}
   .rodape-grade>:first-child{grid-column:1/-1}
 }
 @media(max-width:640px){
@@ -292,6 +292,8 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
   .indicadores li,.indicadores li+li{padding:14px 0;border-left:0}
   .indicadores li+li{border-top:1px solid var(--borda)}
   .acoes .botao{width:100%}
+  .rodape-grade{grid-template-columns:1fr 1fr;gap:40px 24px}
+  .rodape-grade>:last-child{grid-column:1/-1}
   .cookies{left:12px;bottom:12px;width:calc(100% - 24px);padding:20px}
   .cookies .acoes .botao{flex:1 1 40%;width:auto}
   .no{padding:8px 10px;font-size:.75rem;gap:6px}
