@@ -246,6 +246,18 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
 .texto p{margin-top:16px}
 .texto .acoes{margin-top:32px}
 
+/* caso de cliente */
+.caso{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;margin-top:40px;padding:40px}
+.caso img{width:auto;height:84px;filter:var(--logos)}
+.caso figure{margin:28px 0 0}
+.caso blockquote{margin:0;color:var(--texto);font-size:1.25rem;font-weight:500;line-height:1.5}
+.caso figcaption{margin-top:16px}
+.caso figcaption strong{color:var(--texto);font-weight:600}
+.caso dl{margin-top:24px}
+.caso dl div+div{margin-top:20px;padding-top:20px;border-top:1px solid var(--borda)}
+.caso dt{color:var(--texto);font-weight:600}
+.caso dd{margin-top:4px}
+
 @media(max-width:1180px){
   .menu-botao{display:grid;order:1}
   .topo .faixa{gap:10px}
@@ -261,6 +273,7 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
   .tecnologias li:last-child{grid-column:1/-1}
   .ferramentas{grid-template-columns:1fr;gap:32px}
   .historia,.contato{grid-template-columns:1fr;gap:40px}
+  .caso{grid-template-columns:1fr;gap:36px}
   .contato{gap:20px}
   .valores ul,.incluso,.passos{grid-template-columns:repeat(2,1fr)}
   .diferenciais{grid-template-columns:1fr}
@@ -274,6 +287,7 @@ input:focus-visible,textarea:focus-visible{outline-offset:1px}
   :root{--topo:68px}
   .marca img{width:min(220px,100vw - 160px)}
   .secao{padding-block:64px}
+  .caso{padding:24px 20px}
   .solucoes,.tecnologias,.diferenciais,.campos,.indicadores{grid-template-columns:1fr}
   .indicadores li,.indicadores li+li{padding:14px 0;border-left:0}
   .indicadores li+li{border-top:1px solid var(--borda)}
